@@ -27,6 +27,11 @@
           "tipo": "inamovible"
         },
         {
+          "fecha": "2027-03-25",
+          "nombre": "Jueves Santo",
+          "tipo": "no laborable"
+        },
+        {
           "fecha": "2027-03-26",
           "nombre": "Viernes Santo",
           "tipo": "inamovible"
@@ -75,6 +80,11 @@
           "fechaOriginal": "2027-10-12"
         },
         {
+          "fecha": "2027-11-20",
+          "nombre": "Día de la Soberanía Nacional",
+          "tipo": "pendiente de traslado"
+        },
+        {
           "fecha": "2027-12-08",
           "nombre": "Día de la Inmaculada Concepción de María",
           "tipo": "inamovible"
@@ -84,23 +94,22 @@
           "nombre": "Navidad",
           "tipo": "inamovible"
         }
-      ],
-      "diasNoLaborables": [
+      ]
+    },
+    {
+      "anio": 2028,
+      "ultimaActualizacion": "2026-12-31",
+      "fuente": "Ley Nacional 27.399 - fechas fijas",
+      "feriados": [
         {
-          "fecha": "2027-03-25",
-          "nombre": "Jueves Santo",
-          "tipo": "no laborable"
-        }
-      ],
-      "pendientes": [
-        {
-          "fechaOriginal": "2027-11-20",
-          "nombre": "Día de la Soberanía Nacional",
-          "motivo": "Pendiente de decisión oficial sobre su traslado."
+          "fecha": "2028-01-01",
+          "nombre": "Año Nuevo",
+          "tipo": "inamovible"
         },
         {
-          "nombre": "Días no laborables con fines turísticos 2027",
-          "motivo": "Pendientes de confirmación oficial."
+          "fecha": "2028-12-25",
+          "nombre": "Navidad",
+          "tipo": "inamovible"
         }
       ]
     }
